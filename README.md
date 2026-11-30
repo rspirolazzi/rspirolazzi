@@ -65,7 +65,7 @@ Twilio, SMTP and IMAP.
 ## Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/rodrigospirolazzi) ·
-[Email](mailto:rspirolazzi@gmail.com)
+[Email](mailto:rspirolazzi@gmail.com) ·
 [ws:+5491123064018](https://wa.me5491123064018)
 
 ---
